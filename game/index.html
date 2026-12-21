@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>THE NINTH HOUR</title>
+<style>
+  body {
+    margin: 0;
+    background: #0b0d10;
+    color: #e2e8f0;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  #game-container {
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+    border: 2px solid #2d3748;
+    background: #111418;
+  }
+  canvas {
+    display: block;
+    cursor: crosshair;
+  }
+  #status {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #a0aec0;
+    height: 20px;
+    text-align: center;
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game" width="1280" height="720"></canvas>
+  </div>
+  <div id="status" aria-live="polite">Loading The Ninth Hour...</div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
